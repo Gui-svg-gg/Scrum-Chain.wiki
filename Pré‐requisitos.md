@@ -12,3 +12,4 @@
 * Depois de baixar e descompactar o arquivo é só iniciar a rede local.
 
 ## 2. Após iniciada a rede, voce configura a rede no Metamask:
+   ![Adicionar Rede](imagens/Add_Network.png)
